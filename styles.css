@@ -1,0 +1,83 @@
+body {
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: #1c1f26;
+  border-right: 1px solid #2c2f36;
+}
+
+.text-gradient {
+  /* Fallback si no hay clip a texto */
+  color: #9b5de5;
+
+  /* Degradado de fondo */
+  background-image: linear-gradient(90deg, #9b5de5, #00f5d4);
+  background-repeat: no-repeat;
+  background-size: 100%;
+
+  /* Estándar (Firefox y algunos Chromium recientes) */
+  background-clip: text;
+  color: transparent;
+
+  /* WebKit/Blink (Chrome, Edge, Safari) */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+.camera-container {
+  background: #111318;
+  padding: 1rem;
+  border-radius: 1rem;
+  max-width: 720px;
+  box-shadow: 0 0 20px rgba(155, 93, 229, 0.4);
+}
+
+.video-wrap {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+
+#video, #canvas {
+  width: 100%;
+  display: block;
+}
+
+.counter-card {
+  background: #1c1f26;
+  padding: 1rem;
+  border-radius: 50%;
+  width: 110px;
+  height: 110px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 245, 212, 0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+.counter-card i {
+  font-size: 1.5rem;
+  color: #00f5d4;
+}
+.counter-card span {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #9b5de5;
+}
+.counter-card p {
+  font-size: 0.8rem;
+  margin: 0;
+  color: #bbb;
+}
+.counter-card:hover {
+  transform: scale(1.1);
+}
+
+button#btnReset:hover {
+  background-color: #884cd1;
+}
